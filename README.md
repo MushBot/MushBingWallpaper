@@ -52,7 +52,7 @@ Bing 全球每日壁纸归档与浏览程序。按地区抓取 Bing 每日壁纸
 
 ### 方式一：Windows 桌面版（exe）
 
-1. 下载 `dist/BingWallpaperDesktop.exe`。建议将整个 `dist` 文件夹一起解压（其中 `dist/data/` 已预置壁纸数据，打开即可浏览）；若只单独拷贝 exe，首次启动会自动在 exe 同级新建 `data/` 并抓取最近 3 天壁纸。
+1. 从 [Releases](https://github.com/MushBot/MushBingWallpaper/releases/latest) 下载 `BingWallpaperDesktop-1.0.0.zip` 并解压，得到 `BingWallpaperDesktop.exe` 与已预置壁纸数据的 `data/` 目录（建议保持两者同级，打开即有完整内容）。若只单独拷贝 exe，首次启动会自动在 exe 同级新建 `data/` 并抓取最近 3 天壁纸。
 2. 双击 exe，程序自动启动本机服务并打开默认浏览器。
 3. 退出方式：左侧「关于」→「退出桌面程序」。
 
